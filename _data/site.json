@@ -34,7 +34,7 @@
   ],
   "cenove_rozpeti": "36–200 € / noc",
   "formular": {
-    "endpoint": "https://formsubmit.co/ajax/penziontkm@penziontkm.sk",
+    "endpoint": "https://webhunter-admin.webhunter.workers.dev/api/penziontkm/form",
     "demo": false,
     "predmet": "Rezervácia z webu – Penzión TKM"
   },

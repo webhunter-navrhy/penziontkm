@@ -600,3 +600,5 @@ p { margin: 0 0 1em; }
 .druzstva-galeria figcaption { margin-top: .5rem; font-size: .92rem; color: var(--ink-2); }
 .druzstva-galeria figcaption strong { font: 600 .92rem var(--font-nadpis); color: var(--ink); margin-right: .3rem; }
 @media (max-width: 640px) { .druzstva-galeria { grid-template-columns: 1fr 1fr; gap: .8rem; } .druzstva-galeria figcaption { font-size: .85rem; } }
+
+.formular .nepovinne { font: 400 .8rem var(--font-text); color: var(--ink-2); }

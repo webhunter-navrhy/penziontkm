@@ -195,18 +195,29 @@ document.documentElement.classList.add('js');
     if (location.hash.indexOf('#listok-') === 0) naPanel(location.hash.slice(1));
   }
 
-  // formulár: v návrhu ukážkový režim
+  // formulár: dopyt ide cez webhunter-admin priamo na e-mail penziónu (odpoveď = priamo hosťovi)
   document.querySelectorAll('form.formular').forEach(function (f) {
-    var stav = f.querySelector('.formular-stav');
+    var stav = f.querySelector('.formular-stav'), t0 = Date.now(), posiela = false;
+    var datum = function (v) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v); return m ? (+m[3]) + '. ' + (+m[2]) + '. ' + m[1] : v; };
     f.addEventListener('submit', function (e) {
       var endpoint = f.getAttribute('data-endpoint'), demo = f.getAttribute('data-demo') === '1';
       e.preventDefault();
-      if (f.querySelector('.past input').value) return;
+      if (posiela) return;
       if (demo || !endpoint) { stav.textContent = 'Ukážka formulára: nič sa neodosiela. Po spustení webu príde dopyt priamo do penziónu.'; return; }
+      var polia = {};
+      Array.prototype.forEach.call(f.elements, function (el) {
+        if (!el.name || el.name.charAt(0) === '_' || !el.value) return;
+        polia[el.name] = el.type === 'date' ? datum(el.value) : el.value;
+      });
+      var btn = f.querySelector('button[type=submit]');
+      posiela = true; if (btn) btn.disabled = true;
       stav.textContent = 'Odosielam…';
-      fetch(endpoint, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); f.reset(); stav.textContent = 'Ďakujeme, dopyt sme prijali. Ozveme sa vám.'; })
-        .catch(function () { stav.textContent = 'Odoslanie sa nepodarilo. Zavolajte nám alebo napíšte e-mail.'; });
+      fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ type: 'dopyt', fields: polia, hp: f.querySelector('.past input').value, ms: Date.now() - t0, page: location.href }) })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { if (!r.ok || d.error) throw new Error(d.error || ''); }); })
+        .then(function () { f.reset(); stav.textContent = 'Ďakujeme, dopyt sme prijali. Čoskoro sa vám ozveme telefonicky.'; })
+        .catch(function (err) { stav.textContent = ((err && err.message) ? err.message + ' ' : 'Odoslanie sa nepodarilo. ') + 'Prípadne nám zavolajte na 0905 513 186.'; })
+        .then(function () { posiela = false; if (btn) btn.disabled = false; });
     });
   });
 })();
