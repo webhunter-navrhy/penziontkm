@@ -1,30 +1,77 @@
 {
-  "nadpis": "Tréneri a tréningy",
-  "uvod": "Trénuje sa tu celý rok: v lete na antuke, v zime v krytej hale. Termín a zameranie tréningu si dohodnete priamo s trénerom.",
-  "zdroj": "Rudy cez WhatsApp 9.–10. 11. 2026; šéftréner – údaje a fotky pošle Rudy",
-  "treneri": [
-    {
-      "rola": "Šéftréner klubu",
-      "meno": "",
-      "popis": "",
-      "foto": "",
-      "alt": "",
-      "ceny": [],
-      "doplnit": "Meno, krátky popis a fotku doplníme."
-    },
-    {
-      "rola": "Tréner",
-      "meno": "Rudy",
-      "popis": "Poloprofesionálny tenista. Mal na dosah okruh ITF, pribrzdilo ho zranenie – no na kurte maká ďalej a skúsenosti z turnajov odovzdáva na tréningoch.",
-      "foto": "",
-      "alt": "",
-      "ceny": [
-        [
-          "Tréning",
-          "20 € / hod. + kurt"
-        ]
-      ],
-      "doplnit": ""
-    }
-  ]
+ "nadpis": "Tréneri a tréningy",
+ "uvod": "Trénuje sa tu celý rok: v lete na antuke, v zime v krytej hale. Termín a zameranie tréningu si dohodnete priamo s trénerom.",
+ "zdroj": "Rudy cez WhatsApp 12. 12. 2026 – trénerský tím; fotky, profily, skúsenosti a zameranie pošle Rudy",
+ "treneri": [
+  {
+   "rola": "Šéftréner klubu",
+   "meno": "PaedDr. Jozef Mikuš",
+   "popis": "Tréningy poskytuje na základe individuálneho výberu hráčov a po osobnej dohode. Vzhľadom na jeho dlhoročné skúsenosti a individuálny prístup nemá stanovený jednotný cenník.",
+   "foto": "",
+   "alt": "",
+   "ceny": [
+    [
+     "Tréning",
+     "po osobnej dohode"
+    ]
+   ],
+   "doplnit": ""
+  },
+  {
+   "rola": "Tenisový tréner",
+   "meno": "Mgr. Rudolf Dulík",
+   "popis": "",
+   "foto": "",
+   "alt": "",
+   "ceny": [
+    [
+     "Tréning",
+     "25 € / hod. + kurt"
+    ]
+   ],
+   "doplnit": ""
+  },
+  {
+   "rola": "Tenisová trénerka",
+   "meno": "Ing. Miriam Domiková",
+   "popis": "",
+   "foto": "",
+   "alt": "",
+   "ceny": [
+    [
+     "Tréning",
+     "20 € / hod. + kurt"
+    ]
+   ],
+   "doplnit": ""
+  },
+  {
+   "rola": "Tenisová trénerka",
+   "meno": "Lilla Tóth",
+   "popis": "",
+   "foto": "",
+   "alt": "",
+   "ceny": [
+    [
+     "Tréning",
+     "20 € / hod. + kurt"
+    ]
+   ],
+   "doplnit": ""
+  },
+  {
+   "rola": "Kondičný tréner",
+   "meno": "Sebastián Turek",
+   "popis": "Kondičné tréningy, cena dohodou.",
+   "foto": "",
+   "alt": "",
+   "ceny": [
+    [
+     "Kondičný tréning",
+     "cena dohodou"
+    ]
+   ],
+   "doplnit": ""
+  }
+ ]
 }

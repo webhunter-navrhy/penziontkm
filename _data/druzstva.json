@@ -1,46 +1,1510 @@
 {
-  "sezona": "2026",
-  "zdroj": "etenis.sk – Sekcia klub, Prehľad súťaží 2026 (screenshot od Rudyho 9. 11. 2026)",
-  "sutaze": [
+ "sezona": "2026",
+ "zdroj": "etenis.sk – Detail súťaže 2026, súpisky a fotky od Rudyho (WhatsApp 12. 12. 2026). Na web iba mená hráčov – nikdy reg. čísla, kontakty kapitánov.",
+ "druzstva": [
+  {
+   "slug": "extraliga",
+   "sutaz": "Extraliga",
+   "kategoria": "muži",
+   "nazov": "Extraliga mužov",
+   "podnazov": "Najvyššia slovenská tenisová súťaž družstiev",
+   "sezony": [
     {
-      "sutaz": "Extraliga",
-      "kategoria": "muži",
-      "foto": ""
-    },
-    {
-      "sutaz": "MSR",
-      "kategoria": "staršie žiačky",
-      "foto": ""
-    },
-    {
-      "sutaz": "I. trieda",
-      "kategoria": "muži",
-      "foto": ""
-    },
-    {
-      "sutaz": "I. trieda",
-      "kategoria": "dorastenci",
-      "foto": ""
-    },
-    {
-      "sutaz": "I. trieda",
-      "kategoria": "starší žiaci",
-      "foto": ""
-    },
-    {
-      "sutaz": "I. trieda",
-      "kategoria": "staršie žiačky",
-      "foto": ""
-    },
-    {
-      "sutaz": "II. trieda",
-      "kategoria": "dorastenky",
-      "foto": ""
-    },
-    {
-      "sutaz": "Deti do 10 r.",
-      "kategoria": "Davis Cup, Fed Cup, súťaže B a D",
-      "foto": ""
+     "rok": "2026",
+     "vysledok": "7. miesto v Extralige",
+     "tim": "TKM Betliar (A)",
+     "popis": [
+      "Prvé družstvo mužov TKM Betliar hrá najvyššiu slovenskú tenisovú súťaž družstiev. V sezóne 2026 sa v základnej skupine stretlo s Trnavou, Jaslovskými Bohunicami a bratislavskou Sláviou STU.",
+      "V zápase o 7. miesto zdolalo doma na antuke v Betliari TC Baseline Banská Bystrica 4 : 3 a sezónu uzavrelo na 7. mieste z ôsmich najlepších družstiev Slovenska."
+     ],
+     "foto": "druzstvo-extraliga-slavia.jpg",
+     "foto_alt": "Družstvá TKM Betliar (A) a TK Slávia STU Bratislava pred extraligovým zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Jozef Mikuš",
+       "kapitan": true
+      },
+      {
+       "meno": "Pavel Keľo",
+       "kapitan": false
+      },
+      {
+       "meno": "Artem Dzhurdzha",
+       "kapitan": false
+      },
+      {
+       "meno": "Andrej Stehlík",
+       "kapitan": false
+      },
+      {
+       "meno": "Tim Loosen",
+       "kapitan": false
+      },
+      {
+       "meno": "Matej Gálik",
+       "kapitan": false
+      },
+      {
+       "meno": "Bence Tóth",
+       "kapitan": false
+      },
+      {
+       "meno": "Samuel Peško",
+       "kapitan": false
+      },
+      {
+       "meno": "Alex Mokrý",
+       "kapitan": false
+      },
+      {
+       "meno": "Stanislav Valent",
+       "kapitan": false
+      },
+      {
+       "meno": "Rudolf Dulík",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "Extraliga – muži",
+       "info": "Slovenský tenisový zväz · skupinový systém",
+       "zapasy": [
+        {
+         "faza": "Skupina A",
+         "super": "TC EMPIRE Trnava",
+         "skore": "1:6",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina A",
+         "super": "ŠK Blava 1928 J. Bohunice",
+         "skore": "1:6",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina A",
+         "super": "TK Slávia STU Bratislava (A)",
+         "skore": "1:6",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Zápas o 7. miesto",
+         "super": "TC Baseline Banská Bystrica",
+         "skore": "4:3",
+         "v": "v",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Skupina A",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TC EMPIRE Trnava",
+           "z": 3,
+           "v": 3,
+           "pr": 0,
+           "skore": "16:5",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "ŠK Blava 1928 J. Bohunice",
+           "z": 3,
+           "v": 2,
+           "pr": 1,
+           "skore": "13:8",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TK Slávia STU Bratislava (A)",
+           "z": 3,
+           "v": 1,
+           "pr": 2,
+           "skore": "10:11",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TKM Betliar (A)",
+           "z": 3,
+           "v": 0,
+           "pr": 3,
+           "skore": "3:18",
+           "b": 3,
+           "nas": true
+          }
+         ]
+        }
+       ],
+       "poradie": [
+        "TC EMPIRE Trnava",
+        "TK Kúpele Piešťany (A)",
+        "ŠK Blava 1928 J. Bohunice",
+        "TK Love 4 Tennis Bratislava",
+        "MŠK Poprad-Tatry",
+        "TK Slávia STU Bratislava (A)",
+        "TKM Betliar (A)",
+        "TC Baseline Banská Bystrica"
+       ]
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-extraliga-baseline.jpg",
+       "alt": "TKM Betliar (A) a TC Baseline Banská Bystrica pred zápasom o 7. miesto"
+      },
+      {
+       "subor": "druzstvo-extraliga-blava.jpg",
+       "alt": "Nástup družstiev ŠK Blava 1928 J. Bohunice a TKM Betliar (A)"
+      },
+      {
+       "subor": "druzstvo-extraliga-zapas.jpg",
+       "alt": "Extraligový zápas na antukovom kurte"
+      },
+      {
+       "subor": "druzstvo-extraliga-tim.jpg",
+       "alt": "Hráči extraligového družstva TKM Betliar v areáli"
+      },
+      {
+       "subor": "druzstvo-extraliga-tim-2.jpg",
+       "alt": "Extraligové družstvo s priaznivcami pred penziónom TKM"
+      },
+      {
+       "subor": "druzstvo-extraliga-vecera.jpg",
+       "alt": "Spoločná večera extraligového družstva v reštaurácii TKM"
+      },
+      {
+       "subor": "druzstvo-extraliga-vecera-2.jpg",
+       "alt": "Hráči extraligového družstva si pripíjajú po zápase"
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "slug": "starsie-ziacky",
+   "sutaz": "MSR · I. trieda",
+   "kategoria": "staršie žiačky",
+   "nazov": "Staršie žiačky",
+   "podnazov": "Majstrovstvá Slovenska a I. trieda Východoslovenského regiónu",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "4. miesto na Majstrovstvách Slovenska",
+     "tim": "TKM Betliar",
+     "popis": [
+      "Staršie žiačky sú jedným z najúspešnejších družstiev klubu. Na Majstrovstvách Slovenska zdolali v 1. kole TK Žilina 4 : 3 a medzi ôsmimi najlepšími družstvami krajiny obsadili 4. miesto.",
+      "V I. triede Východoslovenského regiónu vyhrali svoju skupinu bez jediného prehratého zápasu, v semifinále porazili TK Mladosť Košice a domov si odniesli striebro."
+     ],
+     "foto": "druzstvo-ziacky-554.jpg",
+     "foto_alt": "Staršie žiačky TKM Betliar a súperky pred zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Jana Keršáková",
+       "kapitan": false
+      },
+      {
+       "meno": "Hanka Kašparová",
+       "kapitan": false
+      },
+      {
+       "meno": "Lara Volfová",
+       "kapitan": false
+      },
+      {
+       "meno": "Elisa Mlynarčíková",
+       "kapitan": false
+      },
+      {
+       "meno": "Karla Farkašovská",
+       "kapitan": false
+      },
+      {
+       "meno": "Jázmyn Pelle",
+       "kapitan": false
+      },
+      {
+       "meno": "Melanie Fabianová",
+       "kapitan": false
+      },
+      {
+       "meno": "Zlata Malets",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "Majstrovstvá Slovenska – staršie žiačky",
+       "info": "Slovenský tenisový zväz · vylučovací systém",
+       "zapasy": [
+        {
+         "faza": "1. kolo",
+         "super": "TK Žilina",
+         "skore": "4:3",
+         "v": "v",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [],
+       "poradie": [
+        "ŠK HSC Piešťany",
+        "TK Slovan Bratislava",
+        "TK 1901 Spišská Nová Ves",
+        "TKM Betliar",
+        "TK Žilina",
+        "TC Baseline Banská Bystrica",
+        "ŠK Blava 1928 J. Bohunice",
+        "TK Slávia STU Bratislava"
+       ]
+      },
+      {
+       "nazov": "I. trieda – staršie žiačky",
+       "info": "Východoslovenský región · skupinový systém",
+       "zapasy": [
+        {
+         "faza": "Skupina B",
+         "super": "TK Mladosť Košice (B)",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina B",
+         "super": "TA Prešov",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina B",
+         "super": "TJ Sokol Prešov",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Semifinále",
+         "super": "TK Mladosť Košice (A)",
+         "skore": "5:1",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Finále",
+         "super": "TK 1901 Spišská Nová Ves",
+         "skore": "1:5",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Skupina B",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TKM Betliar",
+           "z": 3,
+           "v": 3,
+           "pr": 0,
+           "skore": "18:0",
+           "b": 6,
+           "nas": true
+          },
+          {
+           "p": 2,
+           "tim": "TJ Sokol Prešov",
+           "z": 3,
+           "v": 2,
+           "pr": 1,
+           "skore": "8:10",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TK Mladosť Košice (B)",
+           "z": 3,
+           "v": 1,
+           "pr": 2,
+           "skore": "5:13",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TA Prešov",
+           "z": 3,
+           "v": 0,
+           "pr": 3,
+           "skore": "5:13",
+           "b": 3,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": [
+        "TK 1901 Spišská Nová Ves",
+        "TKM Betliar",
+        "TK Mladosť Košice (A)",
+        "TJ Sokol Prešov",
+        "TA Prešov",
+        "TK Mladosť Košice (B)",
+        "1. TC Humenné",
+        "TJT Michalovce"
+       ]
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-ziacky-554.jpg",
+       "alt": "Staršie žiačky TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-ziacky-555.jpg",
+       "alt": "Staršie žiačky TKM Betliar pri nástupe na zápas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "muzi",
+   "sutaz": "I. trieda",
+   "kategoria": "muži",
+   "nazov": "Muži – I. trieda",
+   "podnazov": "Druhé družstvo mužov vo Východoslovenskom regióne",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "1. miesto – víťaz I. triedy",
+     "tim": "TKM Betliar (B)",
+     "popis": [
+      "Druhé družstvo mužov spája skúsených hráčov klubu s odchovancami z dorastu. Pre mladých je to prvá veľká skúsenosť zo súťaže dospelých.",
+      "V sezóne 2026 vyhralo všetkých päť zápasov so skóre 29 : 6 a stalo sa víťazom I. triedy Východoslovenského regiónu."
+     ],
+     "foto": "druzstvo-muzi-b-566.jpg",
+     "foto_alt": "Hráči druhého družstva mužov TKM Betliar s medailami a pohárom za víťazstvo v I. triede",
+     "hraci": [
+      {
+       "meno": "Jozef Mikuš",
+       "kapitan": false
+      },
+      {
+       "meno": "Rudolf Dulík",
+       "kapitan": false
+      },
+      {
+       "meno": "Bence Tóth",
+       "kapitan": false
+      },
+      {
+       "meno": "Samuel Peško",
+       "kapitan": false
+      },
+      {
+       "meno": "Stanislav Valent",
+       "kapitan": false
+      },
+      {
+       "meno": "Adam Mattoš",
+       "kapitan": false
+      },
+      {
+       "meno": "Sebastián Turek",
+       "kapitan": false
+      },
+      {
+       "meno": "Šimon Paulík",
+       "kapitan": false
+      },
+      {
+       "meno": "Tomáš Hradický",
+       "kapitan": false
+      },
+      {
+       "meno": "Matej Šoltýs",
+       "kapitan": false
+      },
+      {
+       "meno": "Timur Török",
+       "kapitan": false
+      },
+      {
+       "meno": "Alessandro Thern",
+       "kapitan": false
+      },
+      {
+       "meno": "Tobias Čuchran",
+       "kapitan": false
+      },
+      {
+       "meno": "Maroš Vido",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "I. trieda – muži",
+       "info": "Východoslovenský región · jednokolovo",
+       "zapasy": [
+        {
+         "faza": "Základná časť",
+         "super": "MTC Snina",
+         "skore": "5:2",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "MŠK Poprad-Tatry (B)",
+         "skore": "5:2",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK 1901 Spišská Nová Ves (B)",
+         "skore": "5:2",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Sabinov",
+         "skore": "7:0",
+         "v": "v",
+         "pozn": "kontumačne"
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TC 92 Levoča",
+         "skore": "7:0",
+         "v": "v",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Konečná tabuľka",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TKM Betliar (B)",
+           "z": 5,
+           "v": 5,
+           "pr": 0,
+           "skore": "29:6",
+           "b": 10,
+           "nas": true
+          },
+          {
+           "p": 2,
+           "tim": "MŠK Poprad-Tatry (B)",
+           "z": 5,
+           "v": 4,
+           "pr": 1,
+           "skore": "21:14",
+           "b": 9,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "MTC Snina",
+           "z": 5,
+           "v": 3,
+           "pr": 2,
+           "skore": "21:14",
+           "b": 8,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TC 92 Levoča",
+           "z": 5,
+           "v": 2,
+           "pr": 3,
+           "skore": "17:18",
+           "b": 7,
+           "nas": false
+          },
+          {
+           "p": 5,
+           "tim": "TK 1901 Spišská Nová Ves (B)",
+           "z": 5,
+           "v": 1,
+           "pr": 4,
+           "skore": "14:21",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 6,
+           "tim": "TK Sabinov",
+           "z": 5,
+           "v": 0,
+           "pr": 5,
+           "skore": "3:32",
+           "b": 3,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-muzi-b-562.jpg",
+       "alt": "Druhé družstvo mužov TKM Betliar so súpermi pred zápasom"
+      },
+      {
+       "subor": "druzstvo-muzi-b-563.jpg",
+       "alt": "Druhé družstvo mužov TKM Betliar so súpermi pred zápasom"
+      },
+      {
+       "subor": "druzstvo-muzi-b-564.jpg",
+       "alt": "Druhé družstvo mužov TKM Betliar so súpermi pred zápasom"
+      },
+      {
+       "subor": "druzstvo-muzi-b-565.jpg",
+       "alt": "Druhé družstvo mužov TKM Betliar so súpermi pred zápasom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dorastenci",
+   "sutaz": "I. trieda",
+   "kategoria": "dorastenci",
+   "nazov": "Dorastenci",
+   "podnazov": "I. trieda Východoslovenského regiónu",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "4. miesto v I. triede",
+     "tim": "TKM Betliar",
+     "popis": [
+      "Dorastenci postúpili zo základnej skupiny z druhého miesta po víťazstvách nad Sláviou UPJŠ Košice a GSM Prešov.",
+      "V záverečnej časti sa prebojovali medzi štyri najlepšie družstvá regiónu a sezónu uzavreli na 4. mieste."
+     ],
+     "foto": "druzstvo-dorastenci-558.jpg",
+     "foto_alt": "Dorastenci TKM Betliar a súperi pred zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Šimon Paulík",
+       "kapitan": false
+      },
+      {
+       "meno": "Tobias Čuchran",
+       "kapitan": false
+      },
+      {
+       "meno": "Tomáš Hradický",
+       "kapitan": false
+      },
+      {
+       "meno": "Ján Dorko",
+       "kapitan": false
+      },
+      {
+       "meno": "Timur Török",
+       "kapitan": false
+      },
+      {
+       "meno": "Alessandro Thern",
+       "kapitan": false
+      },
+      {
+       "meno": "Sebastián Kardoš",
+       "kapitan": false
+      },
+      {
+       "meno": "Jakub Kasper",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "I. trieda – dorastenci",
+       "info": "Východoslovenský región · skupinový systém",
+       "zapasy": [
+        {
+         "faza": "Skupina A",
+         "super": "TK Slávia UPJŠ Košice",
+         "skore": "4:2",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina A",
+         "super": "TK GSM Prešov (B)",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina A",
+         "super": "TA Prešov",
+         "skore": "1:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Semifinále",
+         "super": "TJT Michalovce",
+         "skore": "1:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "O 3. miesto",
+         "super": "TK DRANaM Košice",
+         "skore": "0:6",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Skupina A",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TA Prešov",
+           "z": 3,
+           "v": 3,
+           "pr": 0,
+           "skore": "16:2",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "TKM Betliar",
+           "z": 3,
+           "v": 2,
+           "pr": 1,
+           "skore": "11:7",
+           "b": 5,
+           "nas": true
+          },
+          {
+           "p": 3,
+           "tim": "TK Slávia UPJŠ Košice",
+           "z": 3,
+           "v": 1,
+           "pr": 2,
+           "skore": "7:11",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TK GSM Prešov (B)",
+           "z": 3,
+           "v": 0,
+           "pr": 3,
+           "skore": "2:16",
+           "b": 3,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": [
+        "TJT Michalovce",
+        "TA Prešov",
+        "TK DRANaM Košice",
+        "TKM Betliar",
+        "TK GSM Prešov (A)",
+        "MŠK Poprad-Tatry (A)",
+        "TK Slávia UPJŠ Košice",
+        "TK GSM Prešov (B)"
+       ]
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-dorastenci-558.jpg",
+       "alt": "Dorastenci TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-dorastenci-559.jpg",
+       "alt": "Dorastenci TKM Betliar pri nástupe na zápas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "starsi-ziaci",
+   "sutaz": "I. trieda",
+   "kategoria": "starší žiaci",
+   "nazov": "Starší žiaci",
+   "podnazov": "I. trieda Východoslovenského regiónu",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "3. miesto v I. triede",
+     "tim": "TKM Betliar",
+     "popis": [
+      "Starší žiaci vyhrali tri z piatich zápasov, vrátane výhier 6 : 0 nad GSM Prešov, Sokolom Prešov a Mladosťou Košice.",
+      "V I. triede Východoslovenského regiónu skončili tretí, hneď za Michalovcami a Popradom."
+     ],
+     "foto": "druzstvo-ziaci-549.jpg",
+     "foto_alt": "Starší žiaci TKM Betliar a súperi pred zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Tobias Čuchran",
+       "kapitan": false
+      },
+      {
+       "meno": "Martin Samuel Šabľa",
+       "kapitan": false
+      },
+      {
+       "meno": "Alessandro Thern",
+       "kapitan": false
+      },
+      {
+       "meno": "Sebastián Kardoš",
+       "kapitan": false
+      },
+      {
+       "meno": "Jakub Kasper",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "I. trieda – starší žiaci",
+       "info": "Východoslovenský región · jednokolovo",
+       "zapasy": [
+        {
+         "faza": "Základná časť",
+         "super": "TK GSM Prešov",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "MŠK Poprad-Tatry",
+         "skore": "1:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TJ Sokol Prešov",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Mladosť Košice",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TJT Michalovce",
+         "skore": "1:5",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Konečná tabuľka",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TJT Michalovce",
+           "z": 5,
+           "v": 5,
+           "pr": 0,
+           "skore": "23:7",
+           "b": 10,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "MŠK Poprad-Tatry",
+           "z": 5,
+           "v": 4,
+           "pr": 1,
+           "skore": "25:5",
+           "b": 9,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TKM Betliar",
+           "z": 5,
+           "v": 3,
+           "pr": 2,
+           "skore": "20:10",
+           "b": 8,
+           "nas": true
+          },
+          {
+           "p": 4,
+           "tim": "TK Mladosť Košice",
+           "z": 5,
+           "v": 2,
+           "pr": 3,
+           "skore": "14:16",
+           "b": 7,
+           "nas": false
+          },
+          {
+           "p": 5,
+           "tim": "TJ Sokol Prešov",
+           "z": 5,
+           "v": 1,
+           "pr": 4,
+           "skore": "4:26",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 6,
+           "tim": "TK GSM Prešov",
+           "z": 5,
+           "v": 0,
+           "pr": 5,
+           "skore": "4:26",
+           "b": 5,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-ziaci-548.jpg",
+       "alt": "Starší žiaci TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-ziaci-549.jpg",
+       "alt": "Starší žiaci TKM Betliar pri nástupe na zápas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dorastenky",
+   "sutaz": "II. trieda",
+   "kategoria": "dorastenky",
+   "nazov": "Dorastenky",
+   "podnazov": "II. trieda Východoslovenského regiónu",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "1. miesto – víťazky II. triedy",
+     "tim": "TKM Betliar",
+     "popis": [
+      "Dorastenky vyhrali štyri z piatich zápasov a v napínavom finiši, keď sa o prvé miesto delili tri družstvá s rovnakým počtom bodov, skončili na čele tabuľky.",
+      "Prvé miesto v II. triede Východoslovenského regiónu je odmenou za celú sezónu poctivých tréningov."
+     ],
+     "foto": "druzstvo-dorastenky-570.jpg",
+     "foto_alt": "Dorastenky TKM Betliar a súperky pred zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Nina Skupeňová",
+       "kapitan": false
+      },
+      {
+       "meno": "Jana Keršáková",
+       "kapitan": false
+      },
+      {
+       "meno": "Izabela Tajtáková",
+       "kapitan": false
+      },
+      {
+       "meno": "Lara Volfová",
+       "kapitan": false
+      },
+      {
+       "meno": "Karla Farkašovská",
+       "kapitan": false
+      },
+      {
+       "meno": "Jázmyn Pelle",
+       "kapitan": false
+      },
+      {
+       "meno": "Melanie Fabianová",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "II. trieda – dorastenky",
+       "info": "Východoslovenský región · jednokolovo",
+       "zapasy": [
+        {
+         "faza": "Základná časť",
+         "super": "TJ Sokol Prešov",
+         "skore": "5:1",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TJT Michalovce",
+         "skore": "3:3",
+         "v": "r",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TC 92 Levoča",
+         "skore": "5:1",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Slávia UPJŠ Košice (B)",
+         "skore": "3:3",
+         "v": "r",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK 1901 Spišská Nová Ves (B)",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Konečná tabuľka",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TKM Betliar",
+           "z": 5,
+           "v": 4,
+           "pr": 1,
+           "skore": "22:8",
+           "b": 9,
+           "nas": true
+          },
+          {
+           "p": 2,
+           "tim": "TJ Sokol Prešov",
+           "z": 5,
+           "v": 4,
+           "pr": 1,
+           "skore": "21:9",
+           "b": 9,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TK Slávia UPJŠ Košice (B)",
+           "z": 5,
+           "v": 4,
+           "pr": 1,
+           "skore": "19:11",
+           "b": 9,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TK 1901 Spišská Nová Ves (B)",
+           "z": 4,
+           "v": 1,
+           "pr": 3,
+           "skore": "5:19",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 5,
+           "tim": "TC 92 Levoča",
+           "z": 5,
+           "v": 0,
+           "pr": 5,
+           "skore": "6:24",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 6,
+           "tim": "TJT Michalovce",
+           "z": 4,
+           "v": 1,
+           "pr": 3,
+           "skore": "11:13",
+           "b": 4,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-dorastenky-569.jpg",
+       "alt": "Dorastenky TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-dorastenky-571.jpg",
+       "alt": "Dorastenky TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-dorastenky-572.jpg",
+       "alt": "Dorastenky TKM Betliar pri nástupe na zápas"
+      },
+      {
+       "subor": "druzstvo-dorastenky-573.jpg",
+       "alt": "Dorastenky TKM Betliar pri nástupe na zápas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "deti",
+   "sutaz": "Deti do 10 r.",
+   "kategoria": "Davis Cup, Fed Cup, súťaže B a D",
+   "nazov": "Deti do 10 rokov",
+   "podnazov": "Davis Cup, Fed Cup a súťaže B a D vo Východoslovenskom regióne",
+   "sezony": [
+    {
+     "rok": "2026",
+     "vysledok": "3. miesto v súťaži Deti D",
+     "tim": "TKM Betliar",
+     "popis": [
+      "Najmladší hráči klubu zbierajú prvé zápasové skúsenosti v štyroch súťažiach: v Davis Cupe a Fed Cupe do 10 rokov a v zmiešaných súťažiach detí B a D.",
+      "Výsledky tu nie sú to najdôležitejšie. Každý zápas je pre deti krokom k súťažnému tenisu, k hre za družstvo a k prvým individuálnym turnajom."
+     ],
+     "foto": "druzstvo-deti-576.jpg",
+     "foto_alt": "Najmladší hráči TKM Betliar a súperi pred zápasom na antuke v Betliari",
+     "hraci": [
+      {
+       "meno": "Ema Olšavská",
+       "kapitan": false
+      },
+      {
+       "meno": "Radka Keršáková",
+       "kapitan": false
+      },
+      {
+       "meno": "Stella Mičudová",
+       "kapitan": false
+      },
+      {
+       "meno": "Tamara Čuchranová",
+       "kapitan": false
+      },
+      {
+       "meno": "Lara Farkašovská",
+       "kapitan": false
+      },
+      {
+       "meno": "Yeva Malets",
+       "kapitan": false
+      },
+      {
+       "meno": "Karla Zara Hajdú",
+       "kapitan": false
+      },
+      {
+       "meno": "Sofia Juhaniaková",
+       "kapitan": false
+      },
+      {
+       "meno": "Nela Lajgútová",
+       "kapitan": false
+      },
+      {
+       "meno": "Zara Sabina Annová",
+       "kapitan": false
+      },
+      {
+       "meno": "Ján Vantruba",
+       "kapitan": false
+      },
+      {
+       "meno": "Matúš Jurčo",
+       "kapitan": false
+      },
+      {
+       "meno": "Allan Gallo",
+       "kapitan": false
+      },
+      {
+       "meno": "Matej Paulík",
+       "kapitan": false
+      },
+      {
+       "meno": "Kristián Čabai",
+       "kapitan": false
+      },
+      {
+       "meno": "Teo Novák",
+       "kapitan": false
+      },
+      {
+       "meno": "Florián Šimon",
+       "kapitan": false
+      }
+     ],
+     "sutaze": [
+      {
+       "nazov": "Deti D – zmiešané do 10 r.",
+       "info": "Východoslovenský región · jednokolovo · TKM Betliar (B)",
+       "zapasy": [
+        {
+         "faza": "Základná časť",
+         "super": "Profitennis Academy Prešov (B)",
+         "skore": "0:9",
+         "v": "p",
+         "pozn": "kontumačne"
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Sabinov",
+         "skore": "7:2",
+         "v": "v",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "Profitennis Academy Prešov (A)",
+         "skore": "0:9",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Akademik Košice",
+         "skore": "6:0",
+         "v": "v",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Konečná tabuľka",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "Profitennis Academy Prešov (B)",
+           "z": 4,
+           "v": 4,
+           "pr": 0,
+           "skore": "33:3",
+           "b": 8,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "Profitennis Academy Prešov (A)",
+           "z": 4,
+           "v": 3,
+           "pr": 1,
+           "skore": "30:6",
+           "b": 7,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TKM Betliar (B)",
+           "z": 4,
+           "v": 2,
+           "pr": 2,
+           "skore": "13:20",
+           "b": 5,
+           "nas": true
+          },
+          {
+           "p": 4,
+           "tim": "TK Akademik Košice",
+           "z": 4,
+           "v": 1,
+           "pr": 3,
+           "skore": "9:24",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 5,
+           "tim": "TK Sabinov",
+           "z": 4,
+           "v": 0,
+           "pr": 4,
+           "skore": "2:34",
+           "b": 3,
+           "nas": false
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      },
+      {
+       "nazov": "Deti B – zmiešané do 10 r.",
+       "info": "Východoslovenský región · jednokolovo · TKM Betliar (A)",
+       "zapasy": [
+        {
+         "faza": "Základná časť",
+         "super": "TK 1901 Spišská Nová Ves",
+         "skore": "0:9",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "TK Mladosť Košice (A)",
+         "skore": "0:9",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Základná časť",
+         "super": "MŠK Poprad-Tatry",
+         "skore": "0:9",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Konečná tabuľka",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TK Mladosť Košice (A)",
+           "z": 3,
+           "v": 3,
+           "pr": 0,
+           "skore": "21:6",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "TK 1901 Spišská Nová Ves",
+           "z": 3,
+           "v": 2,
+           "pr": 1,
+           "skore": "18:9",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "MŠK Poprad-Tatry",
+           "z": 3,
+           "v": 1,
+           "pr": 2,
+           "skore": "15:12",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TKM Betliar (A)",
+           "z": 3,
+           "v": 0,
+           "pr": 3,
+           "skore": "0:27",
+           "b": 3,
+           "nas": true
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      },
+      {
+       "nazov": "Davis Cup do 10 r.",
+       "info": "Východoslovenský región · Detský DC a FC – oblastné I",
+       "zapasy": [
+        {
+         "faza": "Skupina A",
+         "super": "TK 1901 Spišská Nová Ves",
+         "skore": "0:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina A",
+         "super": "Profitennis Academy Prešov (B)",
+         "skore": "0:5",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Skupina A",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "TK 1901 Spišská Nová Ves",
+           "z": 2,
+           "v": 2,
+           "pr": 0,
+           "skore": "9:1",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "Profitennis Academy Prešov (B)",
+           "z": 2,
+           "v": 1,
+           "pr": 1,
+           "skore": "6:4",
+           "b": 3,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TKM Betliar",
+           "z": 2,
+           "v": 0,
+           "pr": 2,
+           "skore": "0:10",
+           "b": 2,
+           "nas": true
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      },
+      {
+       "nazov": "Fed Cup do 10 r.",
+       "info": "Východoslovenský región · Detský DC a FC – oblastné I",
+       "zapasy": [
+        {
+         "faza": "Skupina B",
+         "super": "TA Prešov (A)",
+         "skore": "0:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina B",
+         "super": "TK Mladosť Košice (B)",
+         "skore": "0:5",
+         "v": "p",
+         "pozn": ""
+        },
+        {
+         "faza": "Skupina B",
+         "super": "Profitennis Academy Prešov",
+         "skore": "0:5",
+         "v": "p",
+         "pozn": ""
+        }
+       ],
+       "tabulky": [
+        {
+         "nazov": "Skupina B",
+         "riadky": [
+          {
+           "p": 1,
+           "tim": "Profitennis Academy Prešov",
+           "z": 3,
+           "v": 3,
+           "pr": 0,
+           "skore": "14:1",
+           "b": 6,
+           "nas": false
+          },
+          {
+           "p": 2,
+           "tim": "TK Mladosť Košice (B)",
+           "z": 3,
+           "v": 2,
+           "pr": 1,
+           "skore": "10:5",
+           "b": 5,
+           "nas": false
+          },
+          {
+           "p": 3,
+           "tim": "TA Prešov (A)",
+           "z": 3,
+           "v": 1,
+           "pr": 2,
+           "skore": "6:9",
+           "b": 4,
+           "nas": false
+          },
+          {
+           "p": 4,
+           "tim": "TKM Betliar",
+           "z": 3,
+           "v": 0,
+           "pr": 3,
+           "skore": "0:15",
+           "b": 3,
+           "nas": true
+          }
+         ]
+        }
+       ],
+       "poradie": []
+      }
+     ],
+     "fotky": [
+      {
+       "subor": "druzstvo-deti-577.jpg",
+       "alt": "Najmladší hráči TKM Betliar na zápase družstiev"
+      },
+      {
+       "subor": "druzstvo-deti-578.jpg",
+       "alt": "Najmladší hráči TKM Betliar na zápase družstiev"
+      },
+      {
+       "subor": "druzstvo-deti-581.jpg",
+       "alt": "Najmladší hráči TKM Betliar na zápase družstiev"
+      },
+      {
+       "subor": "druzstvo-deti-582.jpg",
+       "alt": "Najmladší hráči TKM Betliar na zápase družstiev"
+      },
+      {
+       "subor": "druzstvo-deti-583.jpg",
+       "alt": "Najmladší hráči TKM Betliar na zápase družstiev"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }

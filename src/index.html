@@ -151,24 +151,20 @@
         <p>Štyri vonkajšie antukové dvorce. Hráme na nich rekreačne, trénujeme aj organizujeme turnaje – firemné turnaje so zľavou.</p>
         <dl class="ceny">
           <div><dt>Kurt</dt><dd>6 € / hod.</dd></div>
-          <div><dt>Tréner</dt><dd>20 € / hod. + kurt</dd></div>
+          <div><dt>Tréner</dt><dd>od 20 € / hod. + kurt</dd></div>
         </dl>
       </div>
     </div>
 
     <div class="druzstva" id="druzstva">
-      <figure class="druzstva-foto">{{ img('2026-druzstvo.jpg', 'Hráči a priaznivci klubu TKM v krytej tenisovej hale', sizes='(min-width: 64rem) 40rem, 92vw') }}</figure>
+      <figure class="druzstva-foto">{{ img('druzstvo-extraliga-baseline.jpg', 'Extraligové družstvo TKM Betliar (A) a TC Baseline Banská Bystrica na antukovom kurte v Betliari', sizes='(min-width: 64rem) 40rem, 92vw') }}</figure>
       <div class="druzstva-text">
         <h3>Extraliga a&nbsp;ďalšie družstvá</h3>
-        <p>Muži TKM hrajú slovenskú tenisovú extraligu. Ďalšie družstvá máme v&nbsp;súťažiach od detí do 10 rokov cez žiakov a&nbsp;dorast až po mužov.</p>
-        <ul class="supiska" role="list">{% for s in data.druzstva.sutaze %}<li{% if loop.first %} class="hlavna"{% endif %}><strong>{{ s.sutaz }}</strong><span>{{ s.kategoria }}</span></li>{% endfor %}</ul>
+        <p>Muži TKM hrajú slovenskú tenisovú extraligu. Ďalšie družstvá máme v&nbsp;súťažiach od detí do 10 rokov cez žiakov a&nbsp;dorast až po mužov. Kliknite na družstvo – nájdete súpisku, zápasy, výsledky aj fotky.</p>
+        <ul class="supiska" role="list">{% for d in data.druzstva.druzstva %}<li{% if loop.first %} class="hlavna"{% endif %}><a href="{{ url('druzstva/' ~ d.slug) }}"><strong>{{ d.sutaz }}</strong><span>{{ d.kategoria }}</span></a></li>{% endfor %}</ul>
         <p class="supiska-zdroj">Súťaže v&nbsp;sezóne {{ data.druzstva.sezona }} podľa etenis.sk</p>
       </div>
     </div>
-    {% set tf = data.druzstva.sutaze|selectattr("foto")|list %}{% if tf %}
-    <div class="druzstva-galeria">{% for s in tf %}
-      <figure>{{ img(s.foto, "Družstvo TKM – " ~ s.sutaz ~ ", " ~ s.kategoria, sizes="(min-width: 64rem) 22rem, 92vw") }}<figcaption><strong>{{ s.sutaz }}</strong> {{ s.kategoria }}</figcaption></figure>{% endfor %}
-    </div>{% endif %}
 
     <div class="treningy" id="treningy">
       <div class="treningy-hlava">
@@ -191,6 +187,25 @@
         </li>
         {% endfor %}
       </ul>
+    </div>
+
+    <div class="nabor" id="nabor">
+      <div class="nabor-text">
+        <p class="nabor-stitok">Tenisová prípravka · deti do 8 rokov</p>
+        <h3>Nábor detí do tenisovej prípravky</h3>
+        <p class="nabor-podnadpis">Vychovávame novú generáciu tenistov.</p>
+        <p>Každoročne otvárame nábor detí do 8 rokov, vo výnimočných prípadoch aj do 10 rokov, z&nbsp;ktorých vytvárame nové skupiny tenisovej prípravky.</p>
+        <p>Pod vedením nášho trénerského tímu deti absolvujú systematický tréningový proces – od prvých tenisových krokov, rozvoja pohybových schopností a&nbsp;osvojenia si správnej techniky až po prípravu na súťažný tenis, reprezentáciu klubu v&nbsp;družstvách a&nbsp;účasť na individuálnych turnajoch.</p>
+        <p>Ku každému dieťaťu pristupujeme individuálne a&nbsp;profesionálne, s&nbsp;dôrazom na jeho dlhodobý športový rozvoj, disciplínu, sebadôveru a&nbsp;pozitívny vzťah k&nbsp;športu.</p>
+        <p class="nabor-kapacita">Kapacita prípravky je obmedzená a&nbsp;čakacie doby môžu byť dlhšie. Ak uvažujete nad tenisovou budúcnosťou svojho dieťaťa, odporúčame kontaktovať nás v&nbsp;dostatočnom predstihu a&nbsp;prejaviť záujem o&nbsp;zaradenie do najbližšej náborovej skupiny.</p>
+        <p class="nabor-vyzva">Urobte prvý krok k&nbsp;tenisovej budúcnosti vášho dieťaťa.</p>
+        <a class="tlacidlo tlacidlo-cierne nabor-tlacidlo" href="#kontakt" data-zaujem="Mám záujem o zaradenie dieťaťa do tenisovej prípravky. Vek dieťaťa: ">Mám záujem o&nbsp;tenisovú prípravku</a>
+      </div>
+      <div class="nabor-fotky">
+        <figure class="nabor-velka">{{ img('2026-tkm-deti.jpg', 'Malí tenisti pod transparentom TKM Betliar', sizes='(min-width: 64rem) 24rem, 92vw') }}</figure>
+        <figure>{{ img('druzstvo-deti-576.jpg', 'Najmladší hráči TKM Betliar so súpermi na antukovom kurte v Betliari', sizes='(min-width: 64rem) 22rem, 46vw') }}</figure>
+        <figure>{{ img('druzstvo-deti-581.jpg', 'Deti z tenisovej prípravky TKM pri nástupe na zápas', sizes='(min-width: 64rem) 22rem, 46vw') }}</figure>
+      </div>
     </div>
 
     <div class="hala" id="hala" data-pasma='{{ data.hala.pasma|tojson }}' data-od="{{ data.hala.od }}" data-do="{{ data.hala.do }}">
@@ -236,7 +251,6 @@
         <figure class="na-sirku">{{ img('2026-trening.jpg', 'Tréning detí na antukovom kurte pred penziónom', sizes='(min-width: 64rem) 28rem, 80vw') }}</figure>
         <figure class="na-sirku">{{ img('turnaj.jpg', 'Účastníci letného tenisového turnaja na antukovom kurte TKM', sizes='(min-width: 64rem) 28rem, 80vw') }}</figure>
         <figure class="na-vysku">{{ img('vitaz.jpg', 'Víťaz turnaja s pohárom a diplomom pri sieti', sizes='(min-width: 64rem) 16rem, 56vw') }}</figure>
-        <figure class="na-vysku">{{ img('2026-tkm-deti.jpg', 'Malí tenisti pod transparentom TKM Betliar', sizes='(min-width: 64rem) 16rem, 56vw') }}</figure>
         <figure class="na-vysku">{{ img('deti-kurt.jpg', 'Dvaja mladí tenisti s diplomami na antukovom kurte', sizes='(min-width: 64rem) 16rem, 56vw') }}</figure>
         <figure class="na-sirku">{{ img('kemp.jpg', 'Deti z tenisového kempu s raketami na kurte', sizes='(min-width: 64rem) 28rem, 80vw') }}</figure>
         <figure class="na-sirku">{{ img('2026-pohare.jpg', 'Poháre pre víťazov turnaja pred vitrínou s trofejami', sizes='(min-width: 64rem) 28rem, 80vw') }}</figure>

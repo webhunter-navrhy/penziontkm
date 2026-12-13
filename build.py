@@ -203,6 +203,21 @@ def main():
         with open(vystup, "w", encoding="utf-8") as fh:
             fh.write(kod)
 
+    # podstránky družstiev: /druzstva/<slug>/ = najnovšia sezóna, staršie /druzstva/<slug>/<rok>/
+    if os.path.exists(os.path.join(SRC, "_druzstvo.html")) and data.get("druzstva", {}).get("druzstva"):
+        tpl = env.get_template("_druzstvo.html")
+        vsetky = data["druzstva"]["druzstva"]
+        for i, d in enumerate(vsetky):
+            for j, s in enumerate(d["sezony"]):
+                cesta = f"druzstva/{d['slug']}/" + ("" if j == 0 else f"{s['rok']}/")
+                obr.reset()
+                kod = tpl.render(d=d, s=s, cesta_druzstva=cesta, cesta=cesta,
+                                 pred=vsetky[i - 1], po=vsetky[(i + 1) % len(vsetky)])
+                os.makedirs(os.path.join(DIST, cesta), exist_ok=True)
+                with open(os.path.join(DIST, cesta, "index.html"), "w", encoding="utf-8") as fh:
+                    fh.write(kod)
+                stranky.append(cesta)
+
     # robots, sitemap, CNAME
     navrh = bool(site.get("navrh"))
     with open(os.path.join(DIST, "robots.txt"), "w") as fh:

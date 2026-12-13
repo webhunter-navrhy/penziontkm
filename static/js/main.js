@@ -48,9 +48,9 @@ document.documentElement.classList.add('js');
 
   // jemné odhalenie pri scrolle
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var ciele = document.querySelectorAll('.sekcia-hlava, .ubyt-mriezka figure, .cennik, .tenis, .hala, .dvojica article, .turnaje figure, .rest-mriezka figure, .trasa li, .pamiatky-zoznam article, .apartman-pas, .druzstva, .druzstva-galeria figure, .treningy, .trener, .oslavy-text, .lk, .wellness-fotky figure');
+    var ciele = document.querySelectorAll('.sekcia-hlava, .ubyt-mriezka figure, .cennik, .tenis, .hala, .dvojica article, .turnaje figure, .rest-mriezka figure, .trasa li, .pamiatky-zoznam article, .apartman-pas, .druzstva, .druzstva-galeria figure, .treningy, .trener, .nabor, .tim-predstavenie-in, .hraci, .sutaz, .tim-galeria, .oslavy-text, .lk, .wellness-fotky figure');
     var io = new IntersectionObserver(function (zaznamy) {
-      zaznamy.forEach(function (z) { if (z.isIntersecting) { z.target.classList.add('je-videt'); io.unobserve(z.target); } });
+      zaznamy.forEach(function (z) { if (z.isIntersecting || z.boundingClientRect.top < 0) { z.target.classList.add('je-videt'); io.unobserve(z.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
     ciele.forEach(function (el) {
       if (el.getBoundingClientRect().top < window.innerHeight) return;
@@ -109,7 +109,7 @@ document.documentElement.classList.add('js');
   });
 
   // galérie: fotka na celú obrazovku
-  var skupiny = document.querySelectorAll('.turnaje-pas, .rest-mriezka, .wellness-fotky, .druzstva-foto, .druzstva-galeria, .hala-foto, .dvojica, .ubyt-mriezka');
+  var skupiny = document.querySelectorAll('.turnaje-pas, .rest-mriezka, .wellness-fotky, .druzstva-foto, .druzstva-galeria, .hala-foto, .dvojica, .ubyt-mriezka, .nabor-fotky, .tim-hlava, .tim-galeria');
   if (skupiny.length && window.HTMLDialogElement) {
     var lupa = document.createElement('dialog');
     lupa.className = 'lupa'; lupa.tabIndex = -1;
@@ -195,9 +195,24 @@ document.documentElement.classList.add('js');
     if (location.hash.indexOf('#listok-') === 0) naPanel(location.hash.slice(1));
   }
 
+  // tlačidlo „Mám záujem…“: predvyplní poznámku a „bez ubytovania“ vo formulári
+  document.querySelectorAll('[data-zaujem]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var f = document.querySelector('form.formular'); if (!f) return;
+      var pozn = f.querySelector('textarea[name="Poznámka"]'), sel = f.querySelector('select[name="Ubytovanie"]');
+      if (pozn && pozn.value.indexOf(a.dataset.zaujem) === -1) pozn.value = a.dataset.zaujem + (pozn.value ? '\n' + pozn.value : '');
+      if (sel) { Array.prototype.forEach.call(sel.options, function (o) { if (o.text.indexOf('Bez ubytovania') === 0) sel.value = o.value; }); sel.dispatchEvent(new Event('change')); }
+      setTimeout(function () { var m = f.querySelector('input[name="Meno a priezvisko"]'); if (m) m.focus({ preventScroll: true }); }, 600);
+    });
+  });
+
   // formulár: dopyt ide cez webhunter-admin priamo na e-mail penziónu (odpoveď = priamo hosťovi)
   document.querySelectorAll('form.formular').forEach(function (f) {
     var stav = f.querySelector('.formular-stav'), t0 = Date.now(), posiela = false;
+    // bez ubytovania (kurt, tréning, prípravka) netreba dátum príchodu
+    var selU = f.querySelector('select[name="Ubytovanie"]'), prichod = f.querySelector('input[name="Príchod"]');
+    var prepni = function () { if (selU && prichod) prichod.required = selU.value.indexOf('Bez ubytovania') !== 0; };
+    if (selU) { selU.addEventListener('change', prepni); f.addEventListener('reset', function () { setTimeout(prepni, 0); }); prepni(); }
     var datum = function (v) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v); return m ? (+m[3]) + '. ' + (+m[2]) + '. ' + m[1] : v; };
     f.addEventListener('submit', function (e) {
       var endpoint = f.getAttribute('data-endpoint'), demo = f.getAttribute('data-demo') === '1';

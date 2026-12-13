@@ -1,0 +1,130 @@
+{% extends "_base.html" %}
+{# Podstránka družstva – generuje build.py pre každé družstvo a sezónu z _data/druzstva.json (d = družstvo, s = sezóna). Iba mená hráčov, nikdy reg. čísla ani kontakty. #}
+{% set titulek = d.nazov ~ ' – sezóna ' ~ s.rok ~ ' | TKM Betliar' %}
+{% set popis = d.nazov ~ ' TKM Betliar v sezóne ' ~ s.rok ~ ': ' ~ s.vysledok ~ '. Súpiska hráčov, zápasy, výsledky a fotky zo zápasov.' %}
+{% macro inicialy(meno) %}{% set casti = meno.split(' ') %}{{ casti[0][0] }}{{ casti[-1][0] }}{% endmacro %}
+{% block obsah %}
+<section class="sekcia podstranka-hlava tim-uvod">
+  <div class="obal">
+    <p class="hero-miesto"><a href="{{ url('') }}#druzstva">Šport · Družstvá</a></p>
+    <p class="tim-sezona"><strong>TKM Betliar</strong><span>Sezóna {{ s.rok }}</span></p>
+    <h1>{{ d.nazov }}</h1>
+    <p class="uvod">{{ d.podnazov }}</p>
+    {% if d.sezony|length > 1 %}<nav class="tim-sezony" aria-label="Sezóny">{% for x in d.sezony %}<a href="{{ url('druzstva/' ~ d.slug ~ ('' if loop.first else '/' ~ x.rok)) }}"{% if x.rok == s.rok %} aria-current="page"{% endif %}>{{ x.rok }}</a>{% endfor %}</nav>{% endif %}
+    <ol class="tim-obsah" role="list">
+      <li><a href="#predstavenie"><span>01</span>Predstavenie</a></li>
+      <li><a href="#supiska"><span>02</span>Súpiska</a></li>
+      <li><a href="#zapasy"><span>03</span>Zápasy a&nbsp;výsledky</a></li>
+      {% if s.fotky %}<li><a href="#galeria"><span>04</span>Fotogaléria</a></li>{% endif %}
+    </ol>
+  </div>
+</section>
+
+<section class="sekcia tim-sekcia tim-predstavenie" id="predstavenie">
+  <div class="obal tim-predstavenie-in">
+    <figure class="tim-hlava oblukovy-ram">{{ img(s.foto, s.foto_alt, sizes='(min-width: 64rem) 46rem, 92vw', eager=True) }}</figure>
+    <div class="tim-text">
+      <p class="tim-cislo"><span>01</span>Predstavenie družstva</p>
+      <p class="tim-vysledok">{{ s.vysledok }}</p>
+      {% for p in s.popis %}<p>{{ p }}</p>{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sekcia tim-sekcia tim-supiska" id="supiska">
+  <div class="obal">
+    <div class="tim-sekcia-hlava">
+      <p class="tim-cislo"><span>02</span>Súpiska hráčov</p>
+      <h2>{{ s.hraci|length }} hráčov v&nbsp;sezóne {{ s.rok }}</h2>
+    </div>
+    <ul class="hraci" role="list">
+      {% for h in s.hraci %}
+      <li class="hrac">
+        {% if h.foto is defined and h.foto %}<figure class="hrac-foto">{{ img(h.foto, h.meno, sizes='12rem') }}</figure>{% else %}<span class="hrac-monogram" aria-hidden="true">{{ inicialy(h.meno) }}</span>{% endif %}
+        <span class="hrac-meno">{{ h.meno }}</span>
+        {% if h.kapitan %}<span class="hrac-rola">kapitán</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="sekcia tim-sekcia tim-zapasy" id="zapasy">
+  <div class="obal">
+    <div class="tim-sekcia-hlava">
+      <p class="tim-cislo"><span>03</span>Zápasy a&nbsp;výsledky</p>
+      <h2>Sezóna {{ s.rok }}</h2>
+    </div>
+    {% for su in s.sutaze %}
+    <div class="sutaz">
+      <div class="sutaz-hlava">
+        <h3>{{ su.nazov }}</h3>
+        <p>{{ su.info }}</p>
+      </div>
+      <div class="sutaz-telo">
+        <ul class="zapasy" role="list">
+          {% for z in su.zapasy %}{% set sk = z.skore.split(':') %}
+          <li class="zapas zapas-{{ z.v }}">
+            <span class="zapas-faza">{{ z.faza }}</span>
+            <span class="zapas-my">{{ s.tim }}</span>
+            <span class="zapas-skore" aria-label="skóre {{ sk[0] }} : {{ sk[1] }}">{{ sk[0] }}<i>:</i>{{ sk[1] }}</span>
+            <span class="zapas-super">{{ z.super }}</span>
+            {% if z.pozn %}<span class="zapas-pozn">{{ z.pozn }}</span>{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% for tb in su.tabulky %}
+        <div class="tabulka-obal">
+          <table class="tabulka">
+            <caption>{{ tb.nazov }}</caption>
+            <thead><tr><th scope="col"><span class="sr">Poradie</span></th><th scope="col">Družstvo</th><th scope="col" title="zápasy">Z</th><th scope="col" title="výhry">V</th><th scope="col" title="prehry">P</th><th scope="col">Skóre</th><th scope="col" title="body">B</th></tr></thead>
+            <tbody>{% for r in tb.riadky %}<tr{% if r.nas %} class="nas"{% endif %}><td>{{ r.p }}.</td><th scope="row">{{ r.tim }}</th><td>{{ r.z }}</td><td>{{ r.v }}</td><td>{{ r.pr }}</td><td>{{ r.skore }}</td><td><strong>{{ r.b }}</strong></td></tr>{% endfor %}</tbody>
+          </table>
+        </div>
+        {% endfor %}
+        {% if su.poradie %}
+        <div class="poradie">
+          <p class="poradie-nadpis">Konečné poradie</p>
+          <ol role="list">{% for p in su.poradie %}<li{% if p.startswith('TKM Betliar') %} class="nas"{% endif %}><span>{{ loop.index }}.</span>{{ p }}</li>{% endfor %}</ol>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+    <p class="supiska-zdroj">Výsledky sezóny {{ s.rok }} podľa etenis.sk</p>
+  </div>
+</section>
+
+{% if s.fotky %}
+<section class="sekcia tim-sekcia tim-galeria-sekcia" id="galeria">
+  <div class="obal">
+    <div class="tim-sekcia-hlava">
+      <p class="tim-cislo"><span>04</span>Fotogaléria zo zápasov</p>
+      <h2>Zo sezóny {{ s.rok }}</h2>
+    </div>
+    <div class="tim-galeria">
+      {% for f in s.fotky %}<figure>{{ img(f.subor, f.alt, sizes='(min-width: 64rem) 28rem, (min-width: 40rem) 46vw, 92vw') }}</figure>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="sekcia tim-dalej">
+  <div class="obal">
+    <div class="tim-dalej-in">
+      <div>
+        <h2>Chcete hrať za TKM Betliar?</h2>
+        <p class="uvod">Tréningy pre deti, mládež aj dospelých vedú naši tréneri celý rok – v&nbsp;lete na antuke, v&nbsp;zime v&nbsp;krytej hale.</p>
+        <div class="tim-dalej-tlacidla">
+          <a class="tlacidlo tlacidlo-cierne" href="{{ url('') }}#nabor">Nábor detí do prípravky</a>
+          <a class="odkaz" href="{{ url('') }}#treningy">Tréneri a&nbsp;tréningy</a>
+        </div>
+      </div>
+      <nav class="tim-dalsie" aria-label="Ďalšie družstvá">
+        <p>Ďalšie družstvá</p>
+        <ul role="list">{% for x in data.druzstva.druzstva %}{% if x.slug != d.slug %}<li><a href="{{ url('druzstva/' ~ x.slug) }}"><strong>{{ x.nazov }}</strong><span>{{ x.sezony[0].vysledok }}</span></a></li>{% endif %}{% endfor %}</ul>
+      </nav>
+    </div>
+  </div>
+</section>
+{% endblock %}
