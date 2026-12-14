@@ -1,7 +1,7 @@
 {
  "nadpis": "Tréneri a tréningy",
  "uvod": "Trénuje sa tu celý rok: v lete na antuke, v zime v krytej hale. Termín a zameranie tréningu si dohodnete priamo s trénerom.",
- "zdroj": "Rudy cez WhatsApp 12. 12. 2026 – trénerský tím; fotky, profily, skúsenosti a zameranie pošle Rudy",
+ "zdroj": "Rudy cez WhatsApp 12. 12. 2026 – trénerský tím; fotky, profily, skúsenosti a zameranie pošle Rudy; 13. 12. Turek 10 € (Rudy)",
  "treneri": [
   {
    "rola": "Šéftréner klubu",
@@ -62,13 +62,13 @@
   {
    "rola": "Kondičný tréner",
    "meno": "Sebastián Turek",
-   "popis": "Kondičné tréningy, cena dohodou.",
+   "popis": "Kondičné tréningy.",
    "foto": "",
    "alt": "",
    "ceny": [
     [
      "Kondičný tréning",
-     "cena dohodou"
+     "10 € / hod."
     ]
    ],
    "doplnit": ""
